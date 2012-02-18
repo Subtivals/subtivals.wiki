@@ -78,8 +78,14 @@ PRÉFÉRENCES
 ===========
 
 Quand l'onglet préférences est activé, le réglage de l'afficheur de sous-titre est possible à la souris.
-Le curseur de la souris n'apparait pas dans l'afficheur. Un glisser-déposer permet de déplacer ce dernier.
-La molette de la souris permet de régler la largeur de l'afficheur. Ctrl + molette permet de régler la hauteur de l'afficheur.
+
+Le curseur de la souris n'apparait pas dans l'afficheur.
+
+Un glisser-déposer permet de déplacer ce dernier.
+
+La molette de la souris permet de régler la largeur de l'afficheur. Shift + molette : réglage fin.
+
+Ctrl + molette permet de régler la hauteur de l'afficheur.
 
 Un premier double-clic sur l'afficheur l'élargit en X, le deuxième l'élargit en Y.
 
