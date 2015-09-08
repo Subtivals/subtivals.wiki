@@ -39,6 +39,9 @@ Welcome to the subtivals wiki!
 
 The files must be saved using UTF-8 encoding.
 
+![UTF8 in Notpad++](https://docs.openclinica.com/sites/fileuploads/akaza/cms-docs/convUtf-8.png)
+![UTF8 in TextEdit](http://res1.sayqua.com/img/utf8te.png)
+
 ### Can I display two languages simultaneously ?
 
 Yes, using the SSA format (.ass), you can define colors and styles.
@@ -59,3 +62,12 @@ In case of hearing impaired subtitling, we have 6 colours in France and some of 
 We have xga (1024x768) projectors with 6 000 lumen of power, but in most cases, we are using the eco mode (4 800 lumen).
 
 It really depends of the configuration of the theatre too.
+
+### Can I edit subtitles with Subtivals ?
+
+No.
+
+We always meant to keep the tool very simple, and focused on one thing: project subtitles.
+There are many (*many*) subtitles editors. Like [Aegisub](http://www.aegisub.org/) or [Subtitle Edit](http://www.nikse.dk/subtitleedit/) which are free and Open Source.
+
+Subtivals will reload the subtitles file automatically when it is being saved. That means you can open two windows and preview your changes instantly.
