@@ -3,6 +3,16 @@
 
 ## Frequently Asked Questions
 
+### The black display window overlaps the software
+
+With one screen, Subtivals shows the display window above the main one. In version 1.8, the default position should prevent overlap.
+
+In case it overlaps, if you have a small screen for example, you can either:
+
+* Open the preferences (`Ctrl+P`) and more or resize the black screen with the mouse+wheel.
+* On Windows, minimize and restore the software window from the task bar
+* On Linux, you can hold the `Alt` key and move the main window 
+
 ### Where can I find examples of subtitles files ?
 
 In order to download the files, use *Right clic* > *Download target...* on the following links:
