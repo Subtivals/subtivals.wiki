@@ -3,6 +3,12 @@
 
 ## Frequently Asked Questions
 
+### Can I use Subtivals without time codes ?
+
+Yes!
+
+Subtivals can play simple text files, where subtitles are separated with a blank line. Subtitles appearance can be determined automatically based on the number of characters or manually using the space bar on keyboard.
+
 ### The black display window overlaps the software
 
 With one screen, Subtivals shows the display window above the main one. In version 1.8, the default position should prevent overlap.
