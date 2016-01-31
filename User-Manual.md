@@ -77,12 +77,15 @@ Subtivals will reload the subtitles file automatically when it is being saved. T
 If the subtitles were prepared for a certain frequency, but are projected using another.
 Subtivals can adjust the speed.
 
-The following table gives the values to be used. (Columns: subtitles file speed, Rows: projected speed)
+The following table gives the values to be used:
+
+* columns: the speed (Frame per second) from the subtitles file
+* rows: the speed to be projected
 
 | FPS        | 23,976      | 24           | 25      | 29,97        |
 |------------|-------------|--------------|---------|--------------|
-| **23,976** | 1           | 0,999        | 0,95904 | 0,8          |
-| **24**     | 1,001001001 | 1            | 0,96    | 0,8008008008 |
-| **25**     | 1,042709376 | 1,0416666667 | 1       | 0,8341675008 |
-| **29,97**  | 1,25        | 1,24875      | 1,1988  | 1            |
+| **23,976** | 100         | 99.9         | 95.904  | 80           |
+| **24**     | 100.1001001 | 100          | 96      | 80.08008008  |
+| **25**     | 104.2709376 | 104.16666667 | 100     | 83.41675008  |
+| **29,97**  | 125         | 124.875      | 119.88  | 100          |
 
