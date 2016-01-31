@@ -82,7 +82,7 @@ The following table gives the values to be used:
 * columns: the speed (Frame per second) from the subtitles file
 * rows: the speed to be projected
 
-| FPS        | 23,976      | 24           | 25      | 29,97        |
+| Speed %    | 23,976      | 24           | 25      | 29,97        |
 |------------|-------------|--------------|---------|--------------|
 | **23,976** | 100         | 99.9         | 95.904  | 80           |
 | **24**     | 100.1001001 | 100          | 96      | 80.08008008  |
