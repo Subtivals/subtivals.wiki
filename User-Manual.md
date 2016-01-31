@@ -71,3 +71,18 @@ We always meant to keep the tool very simple, and focused on one thing: project 
 There are many (*many*) subtitles editors. Like [Aegisub](http://www.aegisub.org/) or [Subtitle Edit](http://www.nikse.dk/subtitleedit/) which are free and Open Source.
 
 Subtivals will reload the subtitles file automatically when it is being saved. That means you can open two windows and preview your changes instantly.
+
+### How to adjust the velocity factor?
+
+If the subtitles were prepared for a certain frequency, but are projected using another.
+Subtivals can adjust the speed.
+
+The following table gives the values to be used. (Columns: subtitles file speed, Rows: projected speed)
+
+|        | 23,976      | 24           | 25      | 29,97        |
+|--------|-------------|--------------|---------|--------------|
+| 23,976 | 1           | 0,999        | 0,95904 | 0,8          |
+| 24     | 1,001001001 | 1            | 0,96    | 0,8008008008 |
+| 25     | 1,042709376 | 1,0416666667 | 1       | 0,8341675008 |
+| 29,97  | 1,25        | 1,24875      | 1,1988  | 1            |
+
