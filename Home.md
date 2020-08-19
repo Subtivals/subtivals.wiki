@@ -16,6 +16,7 @@ Welcome to the subtivals wiki!
 * Support for dual head (Xinerama) setup
 * Hide desktop (fullscreen) on screen monitor
 * Feedback on number of characters per second
+* Comments for the operator
 * Reload subtitles file if modified while playing
 * Shortcut editor
 * Web live remote display
