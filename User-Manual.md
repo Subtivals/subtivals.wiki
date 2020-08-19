@@ -89,3 +89,19 @@ The following table gives the values to be used:
 | **25**     | 104.2709376 | 104.16666667 | 100     | 83.41675008  |
 | **29,97**  | 125         | 124.875      | 119.88  | 100          |
 
+In Subtivals 1.9, a drop down contains main speed conversion factors.
+
+
+### How can I add comments for the operator?
+
+Comments are information for the operator, shown on the software but not projected. This is useful for manual projection for theaters or operas for example. **⚠️ The Comments are only shown when the preferences panel is closed** 
+
+For `.ass` files, in Aegisub, a line can be marked as such with the *Comment* checkbox.
+For `.srt` files, comments have to be added manually, starting with a `#`:
+
+```
+1
+00:00:00,000 --> 00:00:05,000
+This is projected text
+# This is information for the operator
+```
