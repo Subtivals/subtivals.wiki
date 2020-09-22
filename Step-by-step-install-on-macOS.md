@@ -1,15 +1,16 @@
-* double click the subtivlas.dmg to make its content available (name will show up in the Finder sidebar), usually a window opens showing the content as well
-* drag the application subtivals.app from the DMG window into /Applications or on your desktop
+* double click the subtivals.dmg to make its content available (name will show up in the Finder sidebar), usually a window opens showing the content as well
+* drag the application subtivals.app from the DMG window into /Applications (or on your desktop)
 * wait for the copy process to finish
 
 <img width="863" alt="Screenshot 2020-09-22 at 00 03 55" src="https://user-images.githubusercontent.com/630338/93857756-60b85b00-fcbb-11ea-8ecf-d5c89c6fd2eb.png">
 
 * eject the DMG (by clicking the eject button in the Sidebar)
 
-* double-click subtivals.app icon
+* double-click subtivals.app icon from /Applications (or on your desktop)
 
 <img width="951" alt="Screenshot 2020-09-22 at 00 04 24" src="https://user-images.githubusercontent.com/630338/93858058-dae8df80-fcbb-11ea-962b-ed0c78f6427e.png">
-Click cancel
+
+* Click cancel
 
 * go to system preferences on your mac, then "Security & Privacy"
 
