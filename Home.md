@@ -44,3 +44,4 @@ Welcome to the Subtivals wiki!
 ### Customization
 
 * Shortcut editor
+* Advanced settings
