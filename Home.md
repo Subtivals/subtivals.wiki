@@ -1,37 +1,46 @@
-Welcome to the subtivals wiki!
+Welcome to the Subtivals wiki!
 
-## Main Features
+## Main Features (version 2.0+)
 
-* Control play/pause/delay/speed
-* Switch between several modes : timecode based, semi-automatic or fully manual
-* DCP format (smtpe and interop)
-* SSA styles (italic, positions, colors)
-* Override styles (color, font size, italic, bold, margins, alignments)
-* Text outline (color and width)
-* Easily adjust position and size of screen window with the mouse
-* Configure presets for screen positions and overriden styles
-* Support of screen rotation
-* Calibration mode
-* Support for subtitles without timecodes (fixes duration automatically)
-* Support for dual head (Xinerama) setup
-* Hide desktop (fullscreen) on screen monitor
-* Feedback on number of characters per second
-* Comments for the operator
-* Reload subtitles file if modified while playing
-* Shortcut editor
-* Web live remote display
 * Runs on GNU/Linux, Windows, Mac OSX
 * Available in English, French, Spanish and Catalan
 
-## Ubuntu Installation
+### Live
 
-### Using menus
+* Control play/pause/delay/speed
+* Adjust speed using framerates conversion
+* Switch between several modes : timecode based, semi-automatic or fully manual
+* Feedback on number of characters per second
+* Comments for the operator
+* Reload subtitles file if modified while playing
+* Operator preview panel
 
-* Go **Ubuntu Software Centre** > **Edit** > **Software Sources** > **Other Software** and click **Add**.
-* Enter `ppa:mathieu.leplatre/subtivals` and click **Add source**
-* Search for *Subtivals* and install !
+### Subtitles Files
 
-### Using the command-line
+* DCP format (smtpe and interop)
+* SSA styles (italic, positions, colors)
+* Support for subtitles without timecodes (fixes duration automatically)
+* Export operator listing as spreadsheet
+* Search text
+* Jump to line number
 
-    sudo add-apt-repository ppa:mathieu.leplatre/subtivals
-    sudo apt-get update && sudo apt-get install subtivals
+### Appearance
+
+* Override styles (color, font size, italic, bold, margins, alignments)
+* Text outline (color and width)
+* Dark mode
+* Listing large text mode
+
+### Screen Configuration
+
+* Calibration mode
+* Multiple screens support (Xinerama)
+* Easily adjust position and size of screen window with the mouse
+* Configure presets for screen positions and overridden styles
+* Support of screen rotation
+* Hide desktop (fullscreen) on screen monitor
+* Jump to longest line
+
+### Customization
+
+* Shortcut editor
