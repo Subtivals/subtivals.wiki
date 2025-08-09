@@ -103,5 +103,5 @@ For `.srt` files, comments have to be added manually, starting with a `#`:
 1
 00:00:00,000 --> 00:00:05,000
 This is projected text
-# This is information for the operator
+// This is information for the operator
 ```
