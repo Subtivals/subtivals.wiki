@@ -17,11 +17,11 @@ In case it overlaps, if you have a small screen for example, you can either:
 
 In order to download the files, use *Right clic* > *Download target...* on the following links:
 
-* [Simple text](https://raw.githubusercontent.com/traxtech/subtivals/master/examples/text-manual.txt)
-* [Simple text with timecodes](https://raw.githubusercontent.com/traxtech/subtivals/master/examples/text-timecoded.txt)
-* [ASS file with colors](https://raw.githubusercontent.com/traxtech/subtivals/master/examples/rhodesia_sts.ass)
+* [Simple text](https://raw.githubusercontent.com/Subtivals/subtivals/tree/main/examples/text-manual.txt)
+* [Simple text with timecodes](https://raw.githubusercontent.com/Subtivals/subtivals/tree/main/examples/text-timecoded.txt)
+* [ASS file with colors](https://raw.githubusercontent.com/Subtivals/subtivals/tree/main/examples/rhodesia_sts.ass)
 
-[See more...](https://github.com/traxtech/subtivals/tree/master/examples)
+[See more...](https://github.com/Subtivals/subtivals/tree/main/examples)
 
 ### Some characters are not displayed properly
 
