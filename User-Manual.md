@@ -1,6 +1,3 @@
-* [Manuel utilisateur](Manuel-utilisateur) (Français)
-
-
 ## Frequently Asked Questions
 
 ### The black display window overlaps the software
