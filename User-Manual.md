@@ -48,11 +48,6 @@ We have xga (1024x768) projectors with 6 000 lumen of power, but in most cases, 
 
 It really depends of the configuration of the theatre too.
 
-### How do I enable the *Web live* option ?
-
-Subtivals 1.8 (*unreleased*) is able to display subtitles on a Web page. This option is considered experimental and disabled by default. See [detailed instructions](https://github.com/Subtivals/live.subtivals.org/#readme) to get started...
-
-
 ### Can I use Subtivals without time codes ?
 
 Yes!
@@ -102,3 +97,7 @@ For `.srt` files, comments have to be added manually, starting with a `#`:
 This is projected text
 // This is information for the operator
 ```
+
+### How do I enable the *Web live* option ?
+
+Subtivals 1.8+ is able to display subtitles on a Web page. This option is considered experimental and disabled by default. See [detailed instructions](https://github.com/Subtivals/live.subtivals.org/#readme) to get started...
